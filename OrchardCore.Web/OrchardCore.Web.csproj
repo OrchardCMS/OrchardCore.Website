@@ -1,6 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
+    <CrestAppsCoreVersion>1.2.2</CrestAppsCoreVersion>
     <TargetFramework>net10.0</TargetFramework>
     <AspNetCoreHostingModel>InProcess</AspNetCoreHostingModel>
     <Nullable>enable</Nullable>
@@ -27,6 +28,18 @@
 	<PackageReference Include="CrestApps.OrchardCore.AI" Version="2.1.5" />
     <PackageReference Include="CrestApps.OrchardCore.AI.Mcp" Version="2.1.5" />
 	<PackageReference Include="CrestApps.OrchardCore.Resources" Version="2.1.5" />
+    <!-- CrestApps.OrchardCore 2.1.5 bundles CrestApps.Core 1.2.1, whose documentation search client sends no
+         User-Agent, so Cloudflare answers 403 to it from Azure and every docs search comes back empty. 1.2.2 sends
+         one, which DocumentationSearchOptions.UserAgent sets. Every CrestApps.Core package the site uses is pinned
+         to the same version so none stays on 1.2.1. Remove these once CrestApps.OrchardCore ships with
+         CrestApps.Core 1.2.2 or later. -->
+    <PackageReference Include="CrestApps.Core.AI" Version="$(CrestAppsCoreVersion)" />
+    <PackageReference Include="CrestApps.Core.AI.A2A" Version="$(CrestAppsCoreVersion)" />
+    <PackageReference Include="CrestApps.Core.AI.Chat" Version="$(CrestAppsCoreVersion)" />
+    <PackageReference Include="CrestApps.Core.AI.Documents" Version="$(CrestAppsCoreVersion)" />
+    <PackageReference Include="CrestApps.Core.AI.Markdown" Version="$(CrestAppsCoreVersion)" />
+    <PackageReference Include="CrestApps.Core.AI.Mcp" Version="$(CrestAppsCoreVersion)" />
+    <PackageReference Include="CrestApps.Core.Data.YesSql" Version="$(CrestAppsCoreVersion)" />
     <PackageReference Include="Lombiq.Marketing" Version="1.0.1" />
     <PackageReference Include="Lombiq.Marketing.Pirsch" Version="1.0.1" />
     <PackageReference Include="Lombiq.Marketing.UrlShortener" Version="1.0.1" />
