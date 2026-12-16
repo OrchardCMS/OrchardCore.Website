@@ -20,6 +20,7 @@
         "OrchardCore.Navigation",
         "OrchardCore.Recipes",
         "OrchardCore.Resources",
+        "OrchardCore.ResponseCompression",
         "OrchardCore.Roles",
         "OrchardCore.Security",
         "OrchardCore.Settings",
@@ -254,7 +255,7 @@
           "Author": "[js: parameters('AdminUsername')]",
           "Properties": {
             "SearchIndexDocumentationToolSettings": {
-              "BaseUrl": "https://docs.orchardcore.net/",
+              "BaseUrl": "https://docs.orchardcore.net/en/latest/",
               "IndexUrl": "https://docs.orchardcore.net/en/latest/search/search_index.json"
             }
           }
