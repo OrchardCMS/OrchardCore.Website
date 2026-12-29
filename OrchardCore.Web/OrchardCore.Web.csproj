@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
-    <CrestAppsCoreVersion>1.2.2</CrestAppsCoreVersion>
+    <CrestAppsCoreVersion>1.3.0</CrestAppsCoreVersion>
     <TargetFramework>net10.0</TargetFramework>
     <AspNetCoreHostingModel>InProcess</AspNetCoreHostingModel>
     <Nullable>enable</Nullable>
@@ -43,8 +43,8 @@
     <PackageReference Include="Lombiq.Marketing" Version="1.0.1" />
     <PackageReference Include="Lombiq.Marketing.Pirsch" Version="1.0.1" />
     <PackageReference Include="Lombiq.Marketing.UrlShortener" Version="1.0.1" />
-    <PackageReference Include="OrchardCore.Application.Cms.Targets" Version="3.0.1" />
-    <PackageReference Include="OrchardCore.Logging.NLog" Version="3.0.1" />
+    <PackageReference Include="OrchardCore.Application.Cms.Targets" Version="3.0.2" />
+    <PackageReference Include="OrchardCore.Logging.NLog" Version="3.0.2" />
   </ItemGroup>
 
   <!-- Reference the theme and its companion module so they are discovered and loadable during local development -->
